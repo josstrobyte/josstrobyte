@@ -1,6 +1,6 @@
 <!-- 1. BANNER SUPERIOR -->
 <div align="center">
-  <img src="./descarga%20(1).jpg" width="100%" alt="Banner espacial - Josstrobyte" />
+  <img src="./descarga%20(2).jpg" width="100%" alt="Banner espacial - Josstrobyte" />
 </div>
 <!-- SALUDO ANIMADO TIPO CÓDIGO -->
 <div align="center">
