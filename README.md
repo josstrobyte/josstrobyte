@@ -39,7 +39,6 @@
         <li>🚀 <b>Vicepresidente de SAFI UAEMéx</b> (Capítulo Aeroespacial).</li>
         <li>🛰️ Liderando proyectos de <b>CanSat</b> (satélites enlatados).</li>
         <li>🔐 Apasionada por la <b>ciberseguridad, redes y Linux</b> (Fedora & Kali).</li>
-        <li>🎨 <i>"Solo una girlie apasionada por la tecnología, el espacio y el arte."</i></li>
       </ul>
     </td>
     <td width="32%" align="center" valign="middle">
