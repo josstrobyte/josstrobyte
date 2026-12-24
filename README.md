@@ -45,12 +45,11 @@
         <li>🔐 Interesada en <b>ciberseguridad, redes y Linux</b> (Fedora & Kali).</li>
       </ul>
     </td>
-    <td width="32%" align="center" valign="middle">
-      <img src="./assets/planeta.png" width="180" alt="Planeta Tierra" />
+    <td width="35%" align="center" valign="middle">
+      <img src="./descarga%20(4).jpg" width="220" alt="Arte retro tech - Josstrobyte" />
     </td>
   </tr>
 </table>
-
 <br/>
 
 <!-- 5. TECH STACK CON ÍCONOS CUADRADOS (Skill Icons) -->
