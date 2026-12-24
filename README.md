@@ -13,7 +13,7 @@
     <img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=F97316" />
   </a>
   <a href="TU_LINK_DE_LINKEDIN">
-    <img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" />
+    <img src="https://www.linkedin.com/in/joselin-peñaloza-a39330458" />
   </a>
   <a href="https://github.com/josstrobyte?tab=repositories">
     <img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=FFFFFF" />
