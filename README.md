@@ -24,7 +24,7 @@
 <div align="center">
   <img src="https://img.shields.io/badge/Ingeniería_en_Computación-UAEMéx-1E3A8A?style=flat-square&labelColor=0F172A" />
   <img src="https://img.shields.io/badge/Vicepresidente-SAFI_UAEMéx-EA580C?style=flat-square&labelColor=0F172A" />
-  <img src="https://img.shields.io/badge/CanSat_Mission_Lead-Aeroespacial_%26_Ciberseguridad-0284C7?style=flat-square&labelColor=0F172A" />
+  <img src="https://img.shields.io/badge/CanSat_Lead-Software_%26_Ground_Station-0284C7?style=flat-square&labelColor=0F172A" />
 </div>
 
 <br/>
@@ -37,8 +37,10 @@
       <ul>
         <li>👩‍💻 Estudiante de <b>Ingeniería en Computación</b> en la UAEMéx.</li>
         <li>🚀 <b>Vicepresidente de SAFI UAEMéx</b> (Capítulo Aeroespacial).</li>
-        <li>🛰️ Liderando proyectos de <b>CanSat</b> (satélites enlatados).</li>
-        <li>🔐 Apasionada por la <b>ciberseguridad, redes y Linux</b> (Fedora & Kali).</li>
+        <li>🛰️ <b>Líder de proyectos CanSat </b>, además de responsable de <b>software y estación terrena</b>.</li>
+        <li>🔭 Apasionada por impulsar la <b>divulgación científica</b> y acercar la tecnología y el espacio a más personas.</li>
+        <li>🛠️ Amplia experiencia en <b>soporte técnico de software y hardware</b> (diagnóstico, mantenimiento y resolución de problemas).</li>
+        <li>🔐 Interesada en <b>ciberseguridad, redes y Linux</b> (Fedora & Kali).</li>
       </ul>
     </td>
     <td width="32%" align="center" valign="middle">
@@ -53,21 +55,23 @@
 ### 🛠️ Languages & Software
 
 <p>
-  <img src="https://skillicons.dev/icons?i=c,python,java,unity,git,github,figma&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=cpp,python,c,java,unity,git,github,figma&theme=dark" />
 </p>
 
-`Programming:` `C` · `Python` · `Java`  
+`Más usados:` `C++` · `Python`  
+`Otros lenguajes:` `C` · `Java`  
 `Game & Design:` `Unity` · `Figma` · `Git` · `GitHub`
 
 <br/>
 
-### 🔌 Hardware, Linux & Tools
+### 🔌 Hardware, Soporte Técnico & Linux
 
 <p>
   <img src="https://skillicons.dev/icons?i=arduino,raspberrypi,linux,fedora,kali&theme=dark" />
 </p>
 
 `Hardware (CanSat):` `ESP32` · `Arduino` · `Raspberry Pi` · `Altium` · `KiCad`  
+`IT Support:` `Mantenimiento de Hardware` · `Diagnóstico & Troubleshooting` · `Soporte de Software`  
 `Cybersecurity & Office:` `Fedora` · `Kali Linux` · `Excel` · `Inglés (Intermedio)`
 
 <br/>
@@ -86,7 +90,7 @@
     </td>
     <td width="50%" valign="top">
       <h4>🛰️ Proyectos CanSat</h4>
-      <p>Liderazgo técnico y coordinación de subsistemas para misiones de satélites enlatados.</p>
+      <p>Liderazgo técnico, desarrollo de software de vuelo/telemetría y estación terrena para satélites enlatados.</p>
       <img src="https://img.shields.io/badge/En_desarrollo_✦-EA580C?style=flat-square" />
     </td>
   </tr>
