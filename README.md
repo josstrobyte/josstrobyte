@@ -1,4 +1,9 @@
 <!-- 1. BANNER SUPERIOR -->
+<!-- SALUDO ANIMADO TIPO CÓDIGO -->
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=holaaa+soy+Joss+%E2%9C%A8;print(%22Welcome+to+my+orbit!%22)" alt="Typing SVG" />
+</div>
+
 <div align="center">
   <img src="./assets/banner.png" width="100%" alt="Welcome to my orbit - Josstrobyte" />
 </div>
